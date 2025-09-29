@@ -1,0 +1,61 @@
+.topnav {
+    background-color: blue;
+    overflow: hidden;
+}
+
+.topnav a {
+    float: left;
+    background-color: blue;
+    color: aliceblue;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: rgb(140, 171, 255);
+    color: aliceblue;
+}
+
+.topnav a.active {
+    background-color: #acc9ff;
+    color: blue;
+}
+
+h1{
+    font-style: italic;
+    color: blue;
+}
+
+h3{
+    font-style: normal;
+}
+
+p{
+    font-style: normal;
+    float: left;
+}
+
+/*
+.p-app-lab{
+    width: 400;
+}
+    */
+
+/*.video{
+    align-content: center;
+}    */
+
+.container{
+    display: flex;
+    flex-direction: row;
+}
+
+.container :first-child{
+    width: 1150px;
+}
+
+img{
+    width: 392px;
+}
